@@ -1,0 +1,41 @@
+# Smart-Inventory & Task Management API Framework
+
+## [TR] Proje Hakkında
+Bu proje, kurumsal test ortamlarında kullanılan fiziksel cihazların (mobil, tablet, IoT) ve bu cihazlara atanan test görevlerinin yönetimini otomatize etmek için tasarlanmış bir **Backend API** çalışmasıdır.
+
+5+ yıllık Test Otomasyonu tecrübesiyle geliştirilen bu framework, sadece kod yazımını değil; sistem mimarisi, veri doğrulaması ve sürdürülebilir yazılım prensiplerini (SOLID) ön planda tutar.
+
+### Ana Özellikler:
+- **OOP Mimari:** Cihaz ve Görev yönetimi için genişletilebilir sınıf yapıları.
+- **FastAPI Entegrasyonu:** Yüksek performanslı, asenkron ve otomatik dokümantasyon (Swagger) desteği.
+- **Veri Validasyonu:** Pydantic modelleri ile hatalı girişlerin önlenmesi.
+- **İş Mantığı (Business Logic):** Cihaz durum takibi (Müsait, Kullanımda, Bakımda).
+- **Esnek Parametre Yönetimi:** `*args` ve `**kwargs` kullanarak dinamik sorgu oluşturma.
+
+---
+
+## [EN] About the Project
+This project is a **Backend API Framework** designed to automate the management of physical test devices (mobile, tablets, IoT) and the test tasks assigned to these devices in enterprise environments.
+
+Developed with a foundation of 5+ years in Test Automation, this framework focuses not just on coding, but on system architecture, data validation, and sustainable software principles (SOLID).
+
+### Key Features:
+- **OOP Architecture:** Extensible class structures for Device and Task management.
+- **FastAPI Integration:** High-performance, asynchronous support with automatic documentation (Swagger).
+- **Data Validation:** Prevention of invalid inputs using Pydantic models.
+- **Business Logic:** Device status tracking (Available, In Use, Maintenance).
+- **Flexible Parameter Handling:** Dynamic query generation using `*args` and `**kwargs`.
+
+---
+
+## 🛠 Tech Stack / Teknolojiler
+- **Python 3.14+**
+- **FastAPI**
+- **Pydantic**
+- **Uvicorn** (ASGI Server)
+
+## 📁 Structure / Yapı
+- `main.py`: Entry point for the API / API giriş noktası.
+- `models.py`: Pydantic & OOP Models / Veri modelleri.
+- `services.py`: Business logic and managers / İş mantığı ve yöneticiler.
+- `database.py`: In-memory data storage / Bellek içi veri saklama.
